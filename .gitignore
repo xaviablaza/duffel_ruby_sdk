@@ -4,6 +4,7 @@
 /coverage/
 /doc/
 /pkg/
+/spec/config.yml
 /spec/reports/
 /tmp/
 

@@ -1,8 +1,13 @@
 # frozen_string_literal: true
 
-require_relative "duffel_ruby_sdk/version"
+require 'gem_config'
+require 'duffel_ruby_sdk/version'
+require 'duffel_ruby_sdk/client'
+require 'duffel_ruby_sdk/offer_request'
 
 module DuffelRubySdk
-  class Error < StandardError; end
-  # Your code goes here...
+  include GemConfig::Base
+  with_configuration do
+    has :access_token, classes: String
+  end
 end
